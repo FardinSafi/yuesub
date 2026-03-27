@@ -1,26 +1,31 @@
 @import "tailwindcss";
+@import "plyr/dist/plyr.css";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #020617;
+  --foreground: #e2e8f0;
+  --muted: #94a3b8;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-sans: var(--font-noto-sans-hk);
+  --font-mono: var(--font-jetbrains-mono);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-noto-sans-hk), sans-serif;
+}
+
+a {
+  color: inherit;
+}
+
+.plyr {
+  --plyr-color-main: #22d3ee;
+  --plyr-video-control-color: #e2e8f0;
+  --plyr-video-control-background-hover: rgba(15, 23, 42, 0.85);
 }
